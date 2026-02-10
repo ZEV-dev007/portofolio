@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #222;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.about,
+.contact {
+  background: white;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.projects .card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.card a {
+  display: inline-block;
+  margin-right: 10px;
+  margin-top: 10px;
+  text-decoration: none;
+  color: white;
+  background: #222;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.card a:hover {
+  opacity: 0.85;
+}
